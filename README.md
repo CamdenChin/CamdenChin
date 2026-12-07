@@ -1,6 +1,8 @@
 <a href="https://camdenchin.com"><img src="https://camdenchin.github.io/assets/2-og-card-8.png" alt="camden chin" width="480"></a>
 
-I build audiences for companies and write stories for myself. CS major at Duke and ex-SWE at NBCUniversal and Corebridge Financial. I build projects for fun.
+I build audiences for companies and write stories for myself. I build projects for fun.
+
+CS major at Duke and ex-SWE at NBCUniversal and Corebridge Financial. But currently working in growth. 
 
 ### work
 
