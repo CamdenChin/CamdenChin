@@ -1,6 +1,6 @@
 <a href="https://camdenchin.com"><img src="https://camdenchin.github.io/assets/2-og-card-8.png" alt="camden chin" width="480"></a>
 
-I build audiences for companies and write stories for myself. I also write the code that does a lot of it.
+I build audiences for companies and write stories for myself. CS major at Duke and ex-SWE at NBCUniversal. I build projects for fun.
 
 ### work
 
