@@ -1,12 +1,13 @@
 <a href="https://camdenchin.com"><img src="https://camdenchin.github.io/assets/2-og-card-8.png" alt="camden chin" width="480"></a>
 
-I build audiences for companies and write stories for myself. CS major at Duke and ex-SWE at NBCUniversal. I build projects for fun.
+I build audiences for companies and write stories for myself. CS major at Duke and ex-SWE at NBCUniversal and Corebridge Financial. I build projects for fun.
 
 ### work
 
 - **gtm strategist**, [freeport](https://freeportmarkets.com) (yc f25), 2026. I built the Meta ads program from scratch: 4,000 new users at a $13 average CPA.
+- **software engineer**, corebridge financial. I implemented AI-assisted contract lifecycle management tools.
 - **social media**, wheelhouse media group, 2024. I launched [Comfort Food](https://www.tiktok.com/@comfortfood_pod)'s TikTok; one clip reached 5.2M views.
-- **streaming operations intern**, nbc sports. I worked on the live streams for the Paris Olympics.
+- **streaming operations**, nbc sports. I ran the Paris Olympics live streams, including the software side.
 - **duke university**, b.s. computer science, 2026. TA for AI and Cinema.
 
 ### things i've built
